@@ -1149,4 +1149,6 @@ nativo.com, 6167, RESELLER, 59521ca7cc5e9fee
 adagio.io, 1639, RESELLER
 media.net, 8CAXEGFDP, RESELLER
 pubmatic.com, 166063, RESELLER, 5d62403b186f2ace
+bigo.sg, qyfoptvec9, RESELLER
+video.unrulymedia.com, 841707281, RESELLER, 98c21ef9a666c68b
 OWNERDOMAIN=cybergame.ai
