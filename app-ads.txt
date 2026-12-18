@@ -179,6 +179,7 @@ xandr.com, 14082, RESELLER
 yieldmo.com, 3591550211052216798, RESELLER, 6a92c77cfc3d2258
 zmaticoo.com, 5135655, RESELLER
 vungle.com, 6a61865b18a92b0a3b124e2e, DIRECT, c107d686becd2d77
+liftoff.ai, 6a61865b18a92b0a3b124e2e, DIRECT, c107d686becd2d77
 inmobi.com, babb92a5554140078a4306d2fb983821, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
 thunder-monetize.com, 3905806597, RESELLER
